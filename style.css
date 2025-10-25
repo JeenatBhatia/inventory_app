@@ -1,0 +1,105 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px 20px;
+    margin: 0;
+  }
+  
+  /* Page heading */
+  h1 {
+    color: #1f2937;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+  }
+  
+  /* Search form */
+  #search-form {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  #product-name {
+    padding: 10px 15px;
+    width: 250px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: border 0.3s ease;
+  }
+  
+  #product-name:focus {
+    border-color: #3b82f6;
+  }
+  
+  button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: #3b82f6;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+  }
+  
+  /* Result container */
+  #result {
+    margin-top: 20px;
+    width: 360px;
+    background-color: #ffffff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+  }
+  
+  #result:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* Product card content */
+  .product-card h2 {
+    font-size: 1.6rem;
+    color: #1f2937;
+    margin-bottom: 10px;
+  }
+  
+  .product-card p {
+    color: #4b5563;
+    margin: 5px 0;
+  }
+  
+  .product-img {
+    width: 180px;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 400px) {
+    #result, #product-name {
+      width: 90%;
+    }
+  
+    .product-img {
+      width: 150px;
+    }
+  }
+  
